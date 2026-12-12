@@ -1,0 +1,4 @@
+email,password,expected_result,scenario
+SQATEST.sqa01@example.com,Pass@123,success,Valid registered credentials
+SQATEST.sqa01@example.com,WrongPass999,error,Valid email with wrong password
+nobody99_unregistered@example.com,Pass@123,error,Unregistered email address
